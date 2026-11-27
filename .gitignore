@@ -1,0 +1,43 @@
+# Keys and passwords never go into the repository
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets/
+credentials*.json
+token*.json
+
+# Computer clutter
+.DS_Store
+*.log
+__pycache__/
+node_modules/
+.claude/settings.local.json
+
+# Stays on this computer only: scratch work, large raw material
+_local/
+
+# Too big for git. Keep them in the cloud drive and link them from the OS.
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.wav
+*.aif
+*.aiff
+*.psd
+*.psb
+*.raw
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.dng
+*.zip
+*.dmg
+
+# Other repositories that live inside this folder (listed in repos.txt, synced on their own)
+/company/
+/repos/

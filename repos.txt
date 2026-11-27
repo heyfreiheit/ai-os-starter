@@ -1,0 +1,16 @@
+# Other repositories that live inside this OS folder.
+# The sync clones them on every computer and keeps them up to date.
+#
+# One per line: folder, address, mode. Separate with a tab or spaces.
+#
+#   auto     commit, pull and push automatically, like the OS itself
+#   manual   clone and pull only. Nothing is committed or pushed for you.
+#            Use this wherever a push can publish something, such as a website.
+#
+# Examples (remove the # to use one):
+#
+# company               https://github.com/your-company/company-os.git        manual
+# repos/our-website     https://github.com/your-company/our-website.git       manual
+#
+# You rarely write here by hand. When a new repository appears inside the OS folder,
+# the sync adds it to this list as "manual".
