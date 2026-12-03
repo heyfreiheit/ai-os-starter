@@ -62,7 +62,7 @@ Read before: <context files, if any>
 
 - Read the file once for contradictions and gaps. Mark them, do not decide them for the user. Set the status and note where to pick up.
 - Move confirmed, lasting facts into the context file where they belong, with the date and a link back to the interview. Ideas and suggestions stay in the interview until the user confirms them.
-- Facts that colleagues need and may see belong in the company OS. Name them and ask before you write there.
+- Facts that colleagues need and may see belong in the company OS. Name them and ask before you write there. Private topics stay in the personal OS, in `context/private.md`.
 - Write confirmed decisions into `decisions/log.md`.
 - Close with a short recap: the file, which context files changed, what is open, what comes next.
 

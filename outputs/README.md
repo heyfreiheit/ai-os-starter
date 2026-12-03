@@ -18,4 +18,4 @@ The sync never commits or pushes in such a repository. With many websites a push
 
 ## Finished and shared
 
-Your outputs are yours. When something is finished and colleagues need it (a brand guide, a plan for the year), it moves to the company OS or the shared drive, and a link stays here.
+Your outputs are yours. Private projects go to `outputs/private/`. When something is finished and belongs to the company or colleagues need it (a brand guide, a plan for the year, a campaign), it moves to `company/outputs/` or the shared drive, and a link stays here.

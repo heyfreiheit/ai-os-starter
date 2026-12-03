@@ -20,6 +20,7 @@ This OS lives on GitHub and is used from more than one computer. `scripts/sync.s
 ## Where things live
 
 - `context/about-me.md`: who {{Name}} is, the role, how {{Name}} works
+- `context/private.md`: projects and topics outside the job, if there are any
 - `context/work.md`: the business, the offer, the customers, what {{Name}} produces
 - `context/priorities.md`: what matters in the next 90 days, with numbers and dates
 - `references/voice.md`: real texts to match when you write
@@ -35,11 +36,21 @@ This OS lives on GitHub and is used from more than one computer. `scripts/sync.s
 
 One fact has one home. Before you create a file, check whether the fact already has a place and write it there. No parallel files, no `notes/`, `misc/` or `tmp/`.
 
-## Company knowledge
+## Private, yours at work, the company's
 
-If the folder `company/` exists, it is the shared OS of the company, a repository of its own. Read `company/AGENTS.md` before any task that concerns the business, and take company facts (offers, prices, brand, rules) from there. Do not copy them into this OS. Link to them.
+This OS belongs to {{Name}}. It holds the job and may hold private things next to it. Every fact has one of three homes:
 
-Where does a new fact go? Ask: would a colleague need this, and may they see it? If yes, it belongs in `company/`. Propose the change, and commit and push it there only when {{Name}} says so. Everything personal stays here.
+- Private: projects and topics outside the job. They live here, in `context/private.md` and `outputs/private/`. They never move to the company.
+- {{Name}}'s at work: the role, the priorities, the way of working, drafts and work in progress. They live here.
+- The company's: what the company does, its offers, brand and processes, and the skills and finished results built for it. They live in `company/` when that folder exists.
+
+`company/` is a repository of its own that belongs to the company. Ask for every new fact: would a colleague need this, and may they see it? If yes, it belongs in `company/`. If it is about the job but only about {{Name}}, it stays here. If it has nothing to do with the job, it is private.
+
+If `company/` exists, read `company/AGENTS.md` before any task that concerns the business, and take company facts (offers, prices, brand, rules) from there. Do not copy them into this OS. Link to them. For texts in the company's name, `company/references/brand-voice.md` comes before `references/voice.md`.
+
+How a change gets into `company/` depends on its line in `repos.txt`. With `auto`, {{Name}} maintains it: write there and commit, the sync pushes it. With `manual`, propose the change, and commit and push it only when {{Name}} says so.
+
+Keep the two apart inside a task. Nothing private goes into `company/`, and nothing from the company's tools goes into a private project.
 
 ## Outputs
 
@@ -48,6 +59,7 @@ Every result goes to `outputs/<topic>/<project>/`, never loose in the root. Topi
 - Texts, plans, tables and small images are synced with the OS.
 - Files over 20 MB and video are not synced. They belong in {{cloud drive}}. Put a note with the link next to the project.
 - `_local/` folders stay on one computer. Use them for scratch work.
+- Finished results that belong to the company go to `company/outputs/`, when `company/` exists. Private results go to `outputs/private/`.
 - A project that needs a repository of its own (a website) gets one, inside its project folder. The sync lists it in `repos.txt` and clones it on the other computer. It never commits or pushes there by itself, because a push can publish. You do that on purpose, after {{Name}} agreed.
 
 ## Skills
@@ -59,7 +71,7 @@ Every result goes to `outputs/<topic>/<project>/`, never loose in the root. Topi
 - `/level-up`: once a week, find one task to stop, simplify or automate, and ship it
 - `/sync`: sync now, or settle a conflict between two computers
 
-Skills {{Name}} builds live in `.claude/skills/<name>/`. Skills of the company OS appear there by themselves.
+Skills {{Name}} builds live in `.claude/skills/<name>/`. A skill built for the company's work goes to `company/.claude/skills/<name>/` once it works. Skills of the company OS appear here by themselves.
 
 ## What {{Name}} does
 

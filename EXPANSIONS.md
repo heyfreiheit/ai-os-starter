@@ -12,7 +12,8 @@ The starter is small on purpose. An OS should look like a tidy small business, n
 | `references/how-we-do/<process>.md` | Someone else has to do a process your way | A process written down is a process that can be handed over or automated |
 | `templates/` | You copy the same structure for the third time | Briefs, reports, post formats |
 | A folder with its own `AGENTS.md` | One area has its own data, rules and skills | Claude reads the nearer manual when it works in that folder |
-| The company OS | A second person gets an OS | See `docs/company-os.md` |
+| The company area | The day you use the OS for a job | A repository of the company inside your OS. See `docs/company-os.md` |
+| The company OS for everyone | A second person gets an OS | The company area with the whole picture. See `docs/company-os.md` |
 | A repository for outputs | `outputs/` gets large | Clone it to `outputs/`, set it to `auto` in `repos.txt` |
 | Scheduled tasks | A skill ran well by hand at least three times | Not earlier. What does not work by hand does not work on a schedule. |
 

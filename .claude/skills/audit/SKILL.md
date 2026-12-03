@@ -23,7 +23,7 @@ Rate each check green, yellow or red, and write down what you saw, with the file
 - `context/priorities.md` carries a date and the priorities are not past their own deadline.
 - Three finding tests, taken from the user's real work. For each: start at the manual, follow what it points to, and see whether you arrive. Examples: "What is the top priority right now and by when?", "Where is the latest result for project X?", "What was decided about Y and why?" Found by following the manual counts. Found only by searching the whole folder is yellow: the knowledge is there but nothing leads to it.
 - Paths in `AGENTS.md` and in skills that lead nowhere. Folders and files nobody points to.
-- If `company/` exists: facts that were copied from it into this OS instead of linked.
+- If `company/` exists: facts that were copied from it into this OS instead of linked. And the other way round: anything private or about one person that ended up in `company/`, and skills or finished results built for the company that still sit only in the personal OS.
 
 ### 2. It reaches the tools
 

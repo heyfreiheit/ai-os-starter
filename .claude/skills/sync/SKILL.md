@@ -47,7 +47,9 @@ Check `gh auth status`. If the user is signed out, they sign in with `gh auth lo
 
 ## Repositories in repos.txt
 
-The sync only pulls them. It never commits or pushes there, because with a website a push can go live. When the report says such a repository has uncommitted changes or commits that are not pushed, ask the user whether to commit and push, and say what a push does in that project if you know it.
+Those set to `manual` are only pulled. The sync never commits or pushes there, because with a website a push can go live. When the report says such a repository has uncommitted changes or commits that are not pushed, ask the user whether to commit and push, and say what a push does in that project if you know it.
+
+Those set to `auto` are saved and pushed like the OS itself. That is meant for the company area in `company/` while the user is its maintainer. A conflict there is settled the same way as above, inside that folder.
 
 ## Never
 

@@ -3,29 +3,34 @@
 ## Three layers
 
 ```
-GitHub (your company's account)
+GitHub
 │
-├── company-os            shared: what the company does, offers, brand, rules, shared skills
+├── Anna's own account
+│   └── anna-os           hers: role, priorities, voice, drafts, and private things if she likes
 │
-├── anna-os               personal: Anna's role, priorities, voice, her skills, her outputs
-├── ben-os                personal: the same for Ben
+├── Ben's own account
+│   └── ben-os            the same for Ben
 │
-└── our-website           a project with a repository of its own
+└── the company's account
+    ├── company-os        the company's: what it does, offers, brand, processes, rules, shared skills
+    └── our-website       a project with a repository of its own
 ```
+
+A personal OS belongs to the person, the company OS to the company. If Anna leaves, the company keeps everything in its account, and she keeps her OS without the folder `company/`.
 
 On each computer, a personal OS is one folder. The other repositories it needs sit inside it:
 
 ```
 ~/ai/anna-os/                 your OS (synced automatically)
 ├── AGENTS.md                 the operating manual Claude reads first
-├── context/                  who you are, your work, your priorities
+├── context/                  who you are, your work, your priorities, private projects
 ├── references/               your voice, writing style, notes on tools
 ├── connections.md            which tools exist and which Claude can reach
 ├── decisions/log.md          what was decided and why
 ├── interviews/  audits/      dated records
 ├── outputs/                  what Claude produces for you (synced with the OS)
 │   └── websites/our-website/     its own repository (pulled, never pushed for you)
-├── company/                  the company OS, its own repository (pulled, never pushed for you)
+├── company/                  the company OS, its own repository (pulled for readers, also pushed for its maintainer)
 ├── repos.txt                 the list of those other repositories
 └── scripts/sync.sh           keeps all of it in step with GitHub
 ```
@@ -36,8 +41,9 @@ Everything is addressed relative to this one folder. That is why it works the sa
 
 Ask one question: would a colleague need this, and may they see it?
 
-- Yes: the company OS. Offers, prices, opening times, brand, who does what, rules.
-- No: your personal OS. Your priorities, your way of working, your drafts, your interviews.
+- Yes: the company OS. Offers, prices, opening times, brand, who does what, rules, and the skills and finished results built for the company.
+- No, but it is about the job: your personal OS. Your priorities, your way of working, your drafts, your interviews.
+- No, and it has nothing to do with the job: your personal OS too, as a private topic in `context/private.md` and `outputs/private/`. It never moves to the company.
 - Neither: personal data of customers, guests or staff, passwords and keys. They stay in the tools they live in.
 
 One fact has one home. Your OS links to the company OS and does not copy from it. If a price changes, it changes in one place.

@@ -3,7 +3,8 @@
 #
 # One per line: folder, address, mode. Separate with a tab or spaces.
 #
-#   auto     commit, pull and push automatically, like the OS itself
+#   auto     commit, pull and push automatically, like the OS itself.
+#            Use this for the company area while you are the one who maintains it.
 #   manual   clone and pull only. Nothing is committed or pushed for you.
 #            Use this wherever a push can publish something, such as a website.
 #
